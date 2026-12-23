@@ -1,58 +1,92 @@
-## 🤖 AI Agent Workflow
+# PIGNUS V2 — Vitrina pública
 
-This template is optimized for AI-agent-driven development. Everything an agent needs to work here is in the repo — no external tooling required.
+Sitio estático autocontenido (HTML + CSS + JS, sin build) que presenta
+**PIGNUS V2**, la plataforma para PYMES que integra:
 
-- **`AGENTS.md`** — the operating manual every agent reads on session start: the ponytail lazy-senior-dev ruleset plus the planner → executors → auditor wave workflow.
-- **`.workflow/`** — the workflow state, committed so sessions are disposable:
-  - `plan.md` — rolling plan (only the next wave is detailed) + file-ownership map + decision log
-  - `briefs/_template.md` — per-executor handoff brief (task, owned files, forbidden files, verify command)
-  - `audit-checklist.md` — what the auditor verifies on the integrated tree
-- **`skills/`** — on-demand skills, loaded only when triggered (no installation, no MCP):
-  - `security-audit` (Cloudflare) — 6-phase security audit; **required at release gates**
-  - `ponytail`, `ponytail-review`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`
-- **`docs/WORKFLOW.md`** — the full human operating manual (phases 0-5, prompts, cheat sheet).
-- **`scripts/apply-workflow.sh`** — idempotent script to apply this workflow to an existing repo: `./scripts/apply-workflow.sh /path/to/repo`.
+- **PIGNUS Crédito** — evaluación con score, planes de pago, cartera, red de
+  alerta temprana y KYC INE/CURP.
+- **PIGNUS Comercio** — tiendas en línea multi-tenant, catálogo, checkout,
+  pedidos, pagos y recibos.
+- **PIGNUS ID** — identidad verificada, OTP de teléfono y correo, sesiones
+  revocables y roles separados.
 
-### Getting started
+## Ver en local
 
-1. Clone this template (or "Use this template") and push to your remote.
-2. Empty `.workflow/plan.md` (keep the structure), set your README.
-3. Open your AI agent in the repo and switch to the **planner** role (in OpenCode: `Tab`), then paste your project idea. The planner writes the plan and the wave-1 briefs.
-4. Review `plan.md`, approve wave 1, then launch one **executor** per brief in its own `git worktree`.
-5. Integrate with the **integrator** role, audit with the **auditor** role (fresh session), repeat per wave.
-6. Before distributing anything: run the **security-audit** skill.
+No necesita servidor especial, pero ábrelo por HTTP para que las fuentes y las
+rutas relativas funcionen igual que en GitHub Pages:
 
-Roles in OpenCode (if you use it): switch with `Tab` — `planner`, `executor`, `integrator`, `auditor` — each with its own model and prompt already loaded. Full details in [`docs/WORKFLOW.md`](docs/WORKFLOW.md).
+```bash
+python3 -m http.server 8080
+# abre http://127.0.0.1:8080/
+```
 
-### Commit convention (mandatory)
+O con `npx serve .` si lo tienes. Abrir `index.html` con `file://` también
+funciona, aunque algunos navegadores bloquean fuentes locales.
 
-Every commit in this repo follows conventional commits with a short one-line summary:
+## Publicar en GitHub Pages
 
-- `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `test:`, `perf:`, `style:`, `build:`, `ci:`, `revert:` — optional `(scope)`, imperative, lowercase, under ~72 chars.
-- One logical change per commit. No AI attribution, no trailers.
-- `feat:`/`fix:` change behavior; `chore:` doesn't.
-- **Executors:** commit and push ONLY to your own worktree branch (`git push origin <your-branch>`). Never touch `main` or another executor's branch — parallel instances must never be affected.
+El sitio está en la raíz del repo y no requiere compilación:
 
-### Skills (activation cheat sheet)
+1. Sube el repo a GitHub (rama `main`).
+2. En **Settings → Pages**, elige **Source: Deploy from a branch**,
+   branch `main`, folder `/ (root)` y guarda.
+3. Espera a que publique; quedará en `https://<usuario>.github.io/<repo>/`.
+4. Si usas dominio propio, agrega el archivo `CNAME` con tu dominio y
+   configura el DNS. El `.nojekyll` incluido evita que Jekyll ignore archivos.
 
-| Skill | Ask for... | What it does |
-|-------|------------|--------------|
-| `security-audit` | "security audit this codebase" / "find vulnerabilities" / "pen-test" | Full 6-phase security audit (recon → hunt → adversarial validation → report → structured output → verify). Required at release. |
-| `ponytail` | "ponytail" / "be lazy" / "yagni" / "do less" | Reinforces lazy-senior mode (lite/full/ultra). |
-| `ponytail-review` | "review for over-engineering" / "what can we delete" | Diff review hunting over-engineering; one line per finding. |
-| `ponytail-audit` | "audit this codebase" / "find bloat" | Repo-wide over-engineering scan, ranked by biggest cut. |
-| `ponytail-debt` | "ponytail debt" / "list the shortcuts" | Harvests every `ponytail:` comment into a debt ledger. |
-| `ponytail-gain` | "ponytail gain" | Ponytail impact scoreboard. |
-| `ponytail-help` | "ponytail help" | Quick reference card. |
+Las rutas son relativas, así que funciona igual en la raíz de un dominio o en
+un subpath de proyecto (`/pignus-showcase/`).
 
-Skills load automatically when you ask for the trigger — zero setup.
+## Capturas
 
-The workflow in one line: **planner plans one wave → parallel executors in worktrees → integrator integrates → auditor checks the integrated tree → next wave**. See `docs/WORKFLOW.md` for the full protocol.
+La galería referencia `docs/screenshots/*.png`:
 
-## 📜 Project Licenses
+- `docs/screenshots/credito.png`
+- `docs/screenshots/comercio.png`
+- `docs/screenshots/identidad.png`
+- `docs/screenshots/admin.png`
 
-This repository uses a multi-license model to protect different types of assets:
+Si un archivo no existe, el JS mantiene visible una escena ilustrativa en
+HTML/CSS. Al añadir el PNG con ese nombre, la captura real reemplaza la escena
+automáticamente (ver `docs/screenshots/README.md`).
 
-* **Source Code (`/src`, `/scripts`):** Licensed under **Apache 2.0** - See [`LICENSE-SOFTWARE`](LICENSE-SOFTWARE).
-* **Hardware Designs (`/hardware`, `/kicad`):** Licensed under **CERN-OHL-P v2** - See [`LICENSE-HARDWARE`](LICENSE-HARDWARE).
-* **Documentation & Media (`/docs`, LaTeX, Renders):** Licensed under **CC BY 4.0** - See [`LICENSE-MEDIA`](LICENSE-MEDIA).
+## Personalizar
+
+- **Correo de contacto:** `index.html`, sección `#contacto` (busca
+  `EDITAR: sustituye este correo`). Es un `mailto:` de ejemplo; cámbialo por el
+  canal real antes de publicar.
+- **Colores y tipografía:** variables CSS al inicio de
+  `assets/css/styles.css` (`:root`).
+- **Contenido y precios:** todo el texto está en `index.html`.
+- **Logo:** `assets/marca/pignus-simbolo.svg` (símbolo de marca de PIGNUS).
+
+## Estructura
+
+```
+.
+├── index.html                 # Página única: hero, productos, capturas, arquitectura, seguridad, precios, CTA
+├── assets/
+│   ├── css/styles.css         # Sistema visual, responsive, prefers-reduced-motion
+│   ├── js/main.js             # Menú móvil, reveals, fallback de capturas
+│   ├── fonts/                 # Fraunces, Inter e Inconsolata (woff2, SIL OFL 1.1)
+│   ├── marca/pignus-simbolo.svg
+│   └── favicon.svg
+├── docs/screenshots/          # Capturas reales (ver README de la carpeta)
+├── .nojekyll                  # Evita el procesado de Jekyll en GitHub Pages
+└── LICENSE                    # Apache 2.0 (todo el repositorio)
+```
+
+## Accesibilidad y movimiento
+
+- HTML semántico, `lang="es-MX"`, skip link, foco visible, menú móvil con
+  `aria-expanded`, contraste alto y textos alternativos en capturas.
+- `prefers-reduced-motion: reduce` desactiva animaciones, rotaciones y reveals.
+- Sin dependencias externas ni peticiones a CDNs: fuentes y estilos locales.
+
+## Licencia
+
+Todo el repositorio (código del sitio, contenido, medios y marca) se distribuye
+bajo **Apache License 2.0** — ver [`LICENSE`](LICENSE).
+
+Las fuentes incluidas se distribuyen bajo SIL Open Font License 1.1 (ver
+`assets/fonts/README.md` y `assets/fonts/OFL.txt`).

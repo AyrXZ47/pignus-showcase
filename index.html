@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIGNUS V2 — Crédito, comercio e identidad para PYMES</title>
+  <meta name="description" content="PIGNUS V2 reúne PIGNUS Crédito, PIGNUS Comercio y PIGNUS ID en una sola plataforma para PYMES: score, cobranza, red de alerta, KYC INE/CURP y tiendas en línea.">
+  <meta name="theme-color" content="#041847">
+  <meta property="og:title" content="PIGNUS V2 — Crédito, comercio e identidad para PYMES">
+  <meta property="og:description" content="Fiar sin miedo, cobrar a tiempo y vender en línea. Crédito, comercio e identidad verificada en una sola plataforma.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/fraunces-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" id="cabecera">
+    <div class="cabecera__interior contenedor">
+      <a class="marca" href="#inicio" aria-label="PIGNUS V2, ir al inicio">
+        <img class="marca__simbolo" src="assets/marca/pignus-simbolo.svg" alt="" width="34" height="40">
+        <span class="marca__texto">PIGNUS</span>
+        <span class="marca__version">V2</span>
+      </a>
+      <button class="menu-boton" type="button" aria-controls="nav-principal" aria-expanded="false">
+        <span class="menu-boton__lineas" aria-hidden="true"></span>
+        <span class="menu-boton__texto">Menú</span>
+      </button>
+      <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Capturas</a>
+        <a href="#arquitectura">Arquitectura</a>
+        <a href="#confianza">Seguridad</a>
+        <a href="#precios">Precios</a>
+        <a class="boton boton--nav" href="#contacto">Solicitar demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="hero__fondo" aria-hidden="true"></div>
+      <div class="hero__interior contenedor">
+        <div class="hero__texto">
+          <p class="hero__antetitulo" data-revelar>PIGNUS V2 <span aria-hidden="true">/</span> Plataforma para PYMES</p>
+          <h1 class="hero__titulo" id="titulo-hero" data-revelar style="--retraso: 80ms">
+            Fiar sin miedo.<br>
+            Cobrar a tiempo.<br>
+            <em>Vender en línea.</em>
+          </h1>
+          <p class="hero__bajada" data-revelar style="--retraso: 160ms">
+            Crédito, comercio e identidad verificada en una sola plataforma.
+            PIGNUS V2 te da el score, la cobranza, la tienda y el KYC que tu
+            negocio necesita para crecer sin prestar a ciegas.
+          </p>
+          <div class="hero__acciones" data-revelar style="--retraso: 240ms">
+            <a class="boton boton--claro" href="#contacto">Solicitar una demostración</a>
+            <a class="boton boton--fantasma" href="#productos">Conocer los productos</a>
+          </div>
+          <dl class="hero__datos" data-revelar style="--retraso: 320ms">
+            <div>
+              <dt>Suscripción</dt>
+              <dd><strong>$450</strong><span>/ mes</span></dd>
+            </div>
+            <div>
+              <dt>Instalación <span class="dato-promo">promoción</span></dt>
+              <dd><strong>$4,100</strong><span>una vez</span></dd>
+            </div>
+            <div>
+              <dt>Mantenimiento <span class="dato-promo">por intervención</span></dt>
+              <dd><strong>$1,450</strong><span>recomendado cada 3 meses</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual" data-revelar style="--retraso: 200ms">
+          <figure class="sello" aria-label="Sello PIGNUS con un score de crédito de 742 sobre 1000, riesgo bajo">
+            <svg class="sello__svg" viewBox="0 0 560 560" role="img" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="sello-disco" cx="38%" cy="30%" r="78%">
+                  <stop offset="0%" stop-color="#1247a8"/>
+                  <stop offset="55%" stop-color="#082e7c"/>
+                  <stop offset="100%" stop-color="#03143f"/>
+                </radialGradient>
+                <path id="sello-orbita" d="M 280,280 m -224,0 a 224,224 0 1,1 448,0 a 224,224 0 1,1 -448,0"/>
+              </defs>
+
+              <circle cx="280" cy="280" r="268" fill="none" stroke="rgba(166,241,255,.22)" stroke-width="1"/>
+              <circle cx="280" cy="280" r="252" fill="none" stroke="rgba(166,241,255,.12)" stroke-width="1"/>
+
+              <g class="sello__anillo">
+                <circle cx="280" cy="280" r="224" fill="none" stroke="rgba(111,227,255,.35)" stroke-width="1" stroke-dasharray="2 9"/>
+                <text class="sello__texto">
+                  <textPath href="#sello-orbita" startOffset="0">PIGNUS · CRÉDITO · COMERCIO · IDENTIDAD · RED DE CONFIANZA · PIGNUS · CRÉDITO · COMERCIO · IDENTIDAD · </textPath>
+                </text>
+              </g>
+
+              <circle cx="280" cy="280" r="180" fill="url(#sello-disco)" stroke="rgba(166,241,255,.45)" stroke-width="1.25"/>
+              <circle cx="280" cy="280" r="168" fill="none" stroke="rgba(166,241,255,.16)" stroke-width="1"/>
+              <circle cx="280" cy="280" r="160" fill="none" stroke="rgba(166,241,255,.1)" stroke-width="1" stroke-dasharray="1 7"/>
+
+              <circle class="sello__pista" cx="280" cy="280" r="136" fill="none" stroke="rgba(234,242,255,.14)" stroke-width="9"/>
+              <circle class="sello__aro" cx="280" cy="280" r="136" fill="none" stroke="#2fd9ff" stroke-width="9" stroke-linecap="round" transform="rotate(-90 280 280)"/>
+              <circle cx="280" cy="280" r="122" fill="none" stroke="rgba(47,217,255,.22)" stroke-width="1"/>
+
+              <image href="assets/marca/pignus-simbolo.svg" x="213" y="124" width="134" height="158" preserveAspectRatio="xMidYMid meet"/>
+              <text class="sello__score" x="280" y="346" text-anchor="middle">742</text>
+              <text class="sello__etiqueta" x="280" y="369" text-anchor="middle">Score PIGNUS</text>
+              <rect x="222" y="382" width="116" height="25" rx="12.5" fill="rgba(47,217,255,.15)" stroke="rgba(47,217,255,.42)"/>
+              <text class="sello__riesgo-texto" x="280" y="399" text-anchor="middle">Riesgo bajo</text>
+            </svg>
+          </figure>
+
+          <div class="aviso aviso--alerta" aria-hidden="true">
+            <span class="punto punto--ambar"></span>
+            <div>
+              <strong>Red de alerta</strong>
+              <span>2 avisos nuevos hoy</span>
+            </div>
+          </div>
+          <div class="aviso aviso--pago" aria-hidden="true">
+            <span class="punto punto--verde"></span>
+            <div>
+              <strong>Pago recibido</strong>
+              <span>Pedido #1042 · $470</span>
+            </div>
+          </div>
+          <div class="aviso aviso--identidad" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z" fill="currentColor"/></svg>
+            <div>
+              <strong>Identidad verificada</strong>
+              <span>INE + CURP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cinta" aria-label="Capacidades de PIGNUS V2">
+        <ul class="cinta__lista">
+          <li>Crédito y cobranza</li>
+          <li>Score PIGNUS</li>
+          <li>Red de alerta temprana</li>
+          <li>KYC INE + CURP</li>
+          <li>Tiendas multi-tenant</li>
+          <li>Checkout y pedidos</li>
+          <li>Pagos y recibos</li>
+          <li>Identidad verificada</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTOS ============ -->
+    <section class="seccion productos" id="productos" aria-labelledby="titulo-productos">
+      <div class="contenedor">
+        <header class="encabezado-seccion" data-revelar>
+          <p class="antetitulo">Productos</p>
+          <h2 id="titulo-productos">Tres herramientas que trabajan como una sola.</h2>
+          <p class="encabezado-seccion__bajada">
+            Cada producto resuelve una parte del negocio. Juntos comparten
+            clientes, identidad y datos, sin que tengas que capturarlos dos veces.
+          </p>
+        </header>
+
+        <!-- PIGNUS Crédito -->
+        <article class="producto producto--credito" aria-labelledby="titulo-credito">
+          <div class="producto__texto" data-revelar>
+            <p class="producto__etiqueta">Crédito y cobranza</p>
+            <h3 id="titulo-credito">PIGNUS Crédito</h3>
+            <p class="producto__frase">Decide a quién fiar con datos, no con corazonadas.</p>
+            <p class="producto__descripcion">
+              Evalúa solicitudes, autoriza planes de pago y sigue tu cartera al día.
+              Si un cliente se atrasa, la red de alerta temprana lo hace visible para
+              otros negocios.
+            </p>
+            <ul class="lista-rasgos">
+              <li>
+                <strong>Score y evaluación</strong>
+                <span>Riesgo calculado con tu historial y el comportamiento de la red PIGNUS.</span>
+              </li>
+              <li>
+                <strong>Planes de pago</strong>
+                <span>Plazos de 1, 3, 6, 9 y 12 meses, con tasa según el plazo elegido.</span>
+              </li>
+              <li>
+                <strong>Cartera y dashboard</strong>
+                <span>Créditos activos, pagos y salud de tu cartera en un solo lugar.</span>
+              </li>
+              <li>
+                <strong>Red de alerta temprana</strong>
+                <span>Reporta clientes morosos y consulta alertas de otras empresas de la red.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="producto__visual" data-revelar style="--retraso: 120ms">
+            <div class="mock mock--credito" role="img" aria-label="Vista ilustrativa de PIGNUS Crédito: score de 742, plan de pagos y cartera con alerta de atraso">
+              <div class="mock__barra">
+                <span class="mock__titulo">PIGNUS Crédito</span>
+                <span class="mock__rastro">Cartera</span>
+              </div>
+              <div class="mock__cuerpo">
+                <div class="credito-score">
+                  <div class="aro-mini" aria-hidden="true">
+                    <svg viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(234,242,255,.14)" stroke-width="8"/>
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#2fd9ff" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="64.8" transform="rotate(-90 50 50)"/>
+                    </svg>
+                    <span>742</span>
+                  </div>
+                  <div>
+                    <span class="dato-etiqueta">Score del cliente</span>
+                    <strong class="credito-score__valor">Riesgo bajo</strong>
+                    <span class="credito-score__nota">Aprobado · plazo de 6 meses</span>
+                  </div>
+                </div>
+
+                <div class="credito-plan">
+                  <div class="credito-plan__cabecera">
+                    <span>Plan de pagos</span>
+                    <span>6 de 6</span>
+                  </div>
+                  <div class="credito-plan__cuotas">
+                    <span class="cuota cuota--pagada">1</span>
+                    <span class="cuota cuota--pagada">2</span>
+                    <span class="cuota cuota--pagada">3</span>
+                    <span class="cuota cuota--pagada">4</span>
+                    <span class="cuota cuota--actual">5</span>
+                    <span class="cuota">6</span>
+                  </div>
+                </div>
+
+                <div class="credito-cartera">
+                  <div class="credito-fila">
+                    <div>
+                      <strong>Abarrotes La Luna</strong>
+                      <span>$8,400 · 6 meses</span>
+                    </div>
+                    <span class="pastilla pastilla--ok">Al corriente</span>
+                  </div>
+                  <div class="credito-fila">
+                    <div>
+                      <strong>Ferretería Norte</strong>
+                      <span>$12,000 · 9 meses</span>
+                    </div>
+                    <span class="pastilla pastilla--alerta">3 días de atraso</span>
+                  </div>
+                </div>
+
+                <div class="alerta-red">
+                  <span class="pulso" aria-hidden="true"></span>
+                  <span><strong>Red de alerta:</strong> 2 negocios reportaron atraso de este cliente.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PIGNUS Comercio -->
+        <article class="producto producto--comercio producto--invertido" aria-labelledby="titulo-comercio">
+          <div class="producto__texto" data-revelar>
+            <p class="producto__etiqueta">Tiendas y pagos</p>
+            <h3 id="titulo-comercio">PIGNUS Comercio</h3>
+            <p class="producto__frase">Tu tienda en línea, lista para vender.</p>
+            <p class="producto__descripcion">
+              Catálogo, carrito, checkout y pedidos conectados a tu operación.
+              Cada negocio tiene su propia tienda dentro de la misma plataforma,
+              con su identidad y su inventario.
+            </p>
+            <ul class="lista-rasgos">
+              <li>
+                <strong>Tiendas multi-tenant</strong>
+                <span>Una tienda por negocio, con su catálogo, su marca y su propia operación.</span>
+              </li>
+              <li>
+                <strong>Catálogo y productos</strong>
+                <span>Altas, edición, disponibilidad y estadísticas de lo que más vendes.</span>
+              </li>
+              <li>
+                <strong>Checkout y pedidos</strong>
+                <span>Del carrito al pedido, con seguimiento de estado para tu equipo.</span>
+              </li>
+              <li>
+                <strong>Pagos y recibos</strong>
+                <span>Registra pagos y emite recibos sin salir de la plataforma.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="producto__visual" data-revelar style="--retraso: 120ms">
+            <div class="mock mock--comercio" role="img" aria-label="Vista ilustrativa de PIGNUS Comercio: tienda en línea con productos y un pedido pagado">
+              <div class="mock__barra">
+                <span class="mock__titulo">PIGNUS Comercio</span>
+                <span class="mock__rastro">Tienda de Elena</span>
+              </div>
+              <div class="mock__cuerpo mock__cuerpo--comercio">
+                <div class="tienda">
+                  <div class="tienda__portada">
+                    <span class="tienda__sello">Hecho a mano</span>
+                    <strong>Casa Elena</strong>
+                    <span>Café, velas y objetos para el hogar</span>
+                  </div>
+                  <div class="tienda__grid">
+                    <div class="articulo">
+                      <div class="articulo__foto articulo__foto--cafe" aria-hidden="true"><span>CE</span></div>
+                      <strong>Café de altura</strong>
+                      <span>500 g · molido</span>
+                      <em>$280</em>
+                    </div>
+                    <div class="articulo">
+                      <div class="articulo__foto articulo__foto--vela" aria-hidden="true"><span>VE</span></div>
+                      <strong>Vela de soya</strong>
+                      <span>Higo y cedro</span>
+                      <em>$190</em>
+                    </div>
+                    <div class="articulo">
+                      <div class="articulo__foto articulo__foto--taza" aria-hidden="true"><span>TA</span></div>
+                      <strong>Taza de barro</strong>
+                      <span>Edición roja</span>
+                      <em>$260</em>
+                    </div>
+                  </div>
+                </div>
+
+                <aside class="pedido">
+                  <div class="pedido__cabecera">
+                    <span class="dato-etiqueta">Pedido</span>
+                    <strong>#1042</strong>
+                  </div>
+                  <ul class="pedido__lineas">
+                    <li><span>Café de altura × 1</span><span>$280</span></li>
+                    <li><span>Vela de soya × 1</span><span>$190</span></li>
+                  </ul>
+                  <div class="pedido__total">
+                    <span>Total</span>
+                    <strong>$470</strong>
+                  </div>
+                  <div class="pedido__estado">
+                    <span class="pastilla pastilla--ok">Pagado</span>
+                    <span class="pastilla pastilla--suave">En preparación</span>
+                  </div>
+                  <div class="pedido__pasos" aria-hidden="true">
+                    <span class="paso paso--hecho"></span>
+                    <span class="paso paso--hecho"></span>
+                    <span class="paso paso--activo"></span>
+                    <span class="paso"></span>
+                  </div>
+                  <span class="pedido__nota">Recibo emitido · PIGNUS Comercio</span>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PIGNUS ID -->
+        <article class="producto producto--id" aria-labelledby="titulo-id">
+          <div class="producto__texto" data-revelar>
+            <p class="producto__etiqueta">Identidad y confianza</p>
+            <h3 id="titulo-id">PIGNUS ID</h3>
+            <p class="producto__frase">Una identidad verificada para clientes y equipos.</p>
+            <p class="producto__descripcion">
+              Antes de otorgar crédito o abrir una tienda, sabemos quién está al
+              otro lado. PIGNUS ID valida documentos oficiales, confirma canales
+              de contacto y protege cada sesión.
+            </p>
+            <ul class="lista-rasgos">
+              <li>
+                <strong>INE y CURP</strong>
+                <span>Lectura de INE frente y reverso, validación de CURP contra RENAPO y de la INE contra Lista Nominal.</span>
+              </li>
+              <li>
+                <strong>OTP de teléfono y correo</strong>
+                <span>Confirmamos ambos canales antes de crear al cliente.</span>
+              </li>
+              <li>
+                <strong>Sesiones revocables</strong>
+                <span>Cerrar sesión invalida el acceso al instante, aunque alguien haya copiado el token.</span>
+              </li>
+              <li>
+                <strong>Roles y equipo</strong>
+                <span>Subcuentas para tu negocio, panel staff separado y bitácora de auditoría.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="producto__visual" data-revelar style="--retraso: 120ms">
+            <div class="mock mock--id" role="img" aria-label="Vista ilustrativa de PIGNUS ID: credencial de identidad verificada con validaciones de CURP, INE, teléfono y correo">
+              <div class="credencial">
+                <div class="credencial__marca">
+                  <img src="assets/marca/pignus-simbolo.svg" alt="" width="26" height="31">
+                  <span>PIGNUS ID</span>
+                  <span class="credencial__chip">Verificada</span>
+                </div>
+                <div class="credencial__identidad">
+                  <div class="credencial__avatar" aria-hidden="true">MR</div>
+                  <div>
+                    <strong>María Ríos Mendoza</strong>
+                    <span>CURP: RIRM••••••••••••</span>
+                  </div>
+                </div>
+                <ul class="credencial__checks">
+                  <li><span class="check" aria-hidden="true"></span> CURP válida · RENAPO</li>
+                  <li><span class="check" aria-hidden="true"></span> INE vigente · Lista Nominal</li>
+                  <li><span class="check" aria-hidden="true"></span> Teléfono confirmado</li>
+                  <li><span class="check" aria-hidden="true"></span> Correo confirmado</li>
+                </ul>
+                <div class="credencial__pie">
+                  <span>Sesión activa</span>
+                  <span class="credencial__linea" aria-hidden="true"></span>
+                  <span>Token revocable</span>
+                </div>
+              </div>
+
+              <div class="kyc-pasos">
+                <div class="kyc-paso kyc-paso--listo">
+                  <span class="kyc-paso__punto" aria-hidden="true"></span>
+                  <div><strong>Documentos</strong><span>INE frente y reverso</span></div>
+                </div>
+                <div class="kyc-paso kyc-paso--listo">
+                  <span class="kyc-paso__punto" aria-hidden="true"></span>
+                  <div><strong>Validación</strong><span>RENAPO + Lista Nominal</span></div>
+                </div>
+                <div class="kyc-paso kyc-paso--listo">
+                  <span class="kyc-paso__punto" aria-hidden="true"></span>
+                  <div><strong>Contacto</strong><span>OTP teléfono y correo</span></div>
+                </div>
+                <div class="kyc-paso kyc-paso--activo">
+                  <span class="kyc-paso__punto" aria-hidden="true"></span>
+                  <div><strong>Alta</strong><span>Prevalidación consumida una vez</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="seccion galeria" id="galeria" aria-labelledby="titulo-galeria">
+      <div class="contenedor">
+        <header class="encabezado-seccion encabezado-seccion--galeria" data-revelar>
+          <p class="antetitulo">Capturas</p>
+          <h2 id="titulo-galeria">Así se ve por dentro.</h2>
+          <p class="encabezado-seccion__bajada">
+            Cuatro vistas de la plataforma. Si una captura real todavía no está
+            publicada en <code>docs/screenshots/</code>, verás una vista ilustrativa
+            en su lugar.
+          </p>
+        </header>
+
+        <div class="galeria__grid">
+          <figure class="captura" data-revelar>
+            <div class="captura__marco">
+              <img class="captura__img" src="docs/screenshots/credito.png" width="1600" height="1000" loading="lazy" alt="Panel de cartera de PIGNUS Crédito con score, planes de pago y alertas de la red" data-captura-img>
+              <div class="captura__fallback" aria-hidden="true">
+                <div class="escena escena--credito">
+                  <div class="escena__barra"><span>PIGNUS Crédito</span><span>Cartera</span></div>
+                  <div class="escena__cuerpo">
+                    <div class="escena__lado">
+                      <span class="escena__rotulo">Score</span>
+                      <strong class="escena__cifra">742</strong>
+                      <span class="pastilla pastilla--ok">Riesgo bajo</span>
+                    </div>
+                    <div class="escena__grafica">
+                      <div class="barra-grafica"><span style="--h: 42%"></span><span style="--h: 58%"></span><span style="--h: 50%"></span><span style="--h: 74%"></span><span style="--h: 66%"></span><span style="--h: 88%"></span><span style="--h: 80%"></span></div>
+                      <div class="escena__filas">
+                        <div><span>Abarrotes La Luna</span><span class="pastilla pastilla--ok">Al corriente</span></div>
+                        <div><span>Ferretería Norte</span><span class="pastilla pastilla--alerta">Atraso</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption><strong>PIGNUS Crédito</strong><span>Cartera, score y planes de pago.</span></figcaption>
+          </figure>
+
+          <figure class="captura" data-revelar style="--retraso: 80ms">
+            <div class="captura__marco">
+              <img class="captura__img" src="docs/screenshots/comercio.png" width="1600" height="1000" loading="lazy" alt="Tienda en línea de PIGNUS Comercio con catálogo y pedido pagado" data-captura-img>
+              <div class="captura__fallback" aria-hidden="true">
+                <div class="escena escena--comercio">
+                  <div class="escena__barra"><span>PIGNUS Comercio</span><span>Pedidos</span></div>
+                  <div class="escena__cuerpo escena__cuerpo--tienda">
+                    <div class="escena__productos">
+                      <div class="escena__tarjeta"><span class="escena__foto escena__foto--a"></span><span>Café de altura</span><strong>$280</strong></div>
+                      <div class="escena__tarjeta"><span class="escena__foto escena__foto--b"></span><span>Vela de soya</span><strong>$190</strong></div>
+                      <div class="escena__tarjeta"><span class="escena__foto escena__foto--c"></span><span>Taza de barro</span><strong>$260</strong></div>
+                    </div>
+                    <div class="escena__ticket">
+                      <span class="escena__rotulo">Pedido #1042</span>
+                      <div class="escena__linea"><span>Café × 1</span><span>$280</span></div>
+                      <div class="escena__linea"><span>Vela × 1</span><span>$190</span></div>
+                      <div class="escena__total"><span>Total</span><strong>$470</strong></div>
+                      <span class="pastilla pastilla--ok">Pagado</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption><strong>PIGNUS Comercio</strong><span>Tienda, catálogo, checkout y pedidos.</span></figcaption>
+          </figure>
+
+          <figure class="captura" data-revelar style="--retraso: 160ms">
+            <div class="captura__marco">
+              <img class="captura__img" src="docs/screenshots/identidad.png" width="1600" height="1000" loading="lazy" alt="Flujo de verificación de identidad de PIGNUS ID con INE, CURP y OTP" data-captura-img>
+              <div class="captura__fallback" aria-hidden="true">
+                <div class="escena escena--identidad">
+                  <div class="escena__barra"><span>PIGNUS ID</span><span>Verificación</span></div>
+                  <div class="escena__cuerpo escena__cuerpo--identidad">
+                    <div class="escena__credencial">
+                      <span class="escena__avatar">MR</span>
+                      <div>
+                        <strong>María Ríos Mendoza</strong>
+                        <span>RIRM••••••••••••</span>
+                      </div>
+                      <span class="pastilla pastilla--ok">Verificada</span>
+                    </div>
+                    <div class="escena__pasos">
+                      <div class="escena__paso"><span class="check"></span>INE frente y reverso</div>
+                      <div class="escena__paso"><span class="check"></span>CURP · RENAPO</div>
+                      <div class="escena__paso"><span class="check"></span>INE · Lista Nominal</div>
+                      <div class="escena__paso"><span class="check"></span>Teléfono y correo · OTP</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption><strong>PIGNUS ID</strong><span>KYC con INE, CURP, OTP y sesiones seguras.</span></figcaption>
+          </figure>
+
+          <figure class="captura" data-revelar style="--retraso: 240ms">
+            <div class="captura__marco">
+              <img class="captura__img" src="docs/screenshots/admin.png" width="1600" height="1000" loading="lazy" alt="Panel de staff con solicitudes de alta de empresas y auditoría" data-captura-img>
+              <div class="captura__fallback" aria-hidden="true">
+                <div class="escena escena--admin">
+                  <div class="escena__barra"><span>Panel staff</span><span>Solicitudes</span></div>
+                  <div class="escena__cuerpo escena__cuerpo--admin">
+                    <div class="escena__fila escena__fila--cabecera"><span>Negocio</span><span>Expediente</span><span>Estado</span></div>
+                    <div class="escena__fila"><span>Abarrotes La Luna</span><span class="escena__progreso"><i style="--w: 100%"></i></span><span class="pastilla pastilla--ok">Aprobada</span></div>
+                    <div class="escena__fila"><span>Casa Elena</span><span class="escena__progreso"><i style="--w: 80%"></i></span><span class="pastilla pastilla--alerta">En revisión</span></div>
+                    <div class="escena__fila"><span>Ferretería Norte</span><span class="escena__progreso"><i style="--w: 45%"></i></span><span class="pastilla pastilla--suave">Pendiente</span></div>
+                    <div class="escena__nota">Auditoría append-only · cada acción queda registrada</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption><strong>Panel staff</strong><span>Solicitudes de alta, documentos y auditoría.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARQUITECTURA ============ -->
+    <section class="seccion arquitectura" id="arquitectura" aria-labelledby="titulo-arquitectura">
+      <div class="contenedor">
+        <div class="arquitectura__grid">
+          <header class="encabezado-seccion encabezado-seccion--arquitectura" data-revelar>
+            <p class="antetitulo">Arquitectura</p>
+            <h2 id="titulo-arquitectura">Rust de punta a punta. Multi-tenant por diseño.</h2>
+            <p class="encabezado-seccion__bajada">
+              Un frontend en WebAssembly, una API en Axum y MongoDB. Sin piezas
+              de más: la misma disciplina que usamos para cuidar los datos de tu
+              negocio.
+            </p>
+            <dl class="arquitectura__datos">
+              <div>
+                <dt>Frontend</dt>
+                <dd>Dioxus 0.7 <span>WASM</span></dd>
+              </div>
+              <div>
+                <dt>Backend</dt>
+                <dd>Axum + Tokio <span>Rust</span></dd>
+              </div>
+              <div>
+                <dt>Datos</dt>
+                <dd>MongoDB <span>pool propio</span></dd>
+              </div>
+            </dl>
+          </header>
+
+          <div class="diagrama" data-revelar style="--retraso: 120ms">
+            <div class="diagrama__columna">
+              <div class="nodo">
+                <span class="nodo__tipo">Cliente</span>
+                <strong>Portal de la PYME</strong>
+                <span>Dioxus 0.7 · WASM</span>
+              </div>
+              <div class="nodo nodo--separado">
+                <span class="nodo__tipo">Interno</span>
+                <strong>Panel staff</strong>
+                <span>Identidad separada · 1 h</span>
+              </div>
+            </div>
+
+            <div class="diagrama__enlace" aria-hidden="true"><span>HTTPS · JWT + cookie HttpOnly</span></div>
+
+            <div class="diagrama__columna">
+              <div class="nodo nodo--api">
+                <span class="nodo__tipo">Servidor</span>
+                <strong>API PIGNUS</strong>
+                <span>Axum + Tokio</span>
+                <ul class="nodo__lista">
+                  <li>Tenant desde el token</li>
+                  <li>Sesión revocable por petición</li>
+                  <li>Roles empresa / staff</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="diagrama__enlace" aria-hidden="true"><span>consultas filtradas por empresa</span></div>
+
+            <div class="diagrama__columna">
+              <div class="nodo nodo--db">
+                <span class="nodo__tipo">Persistencia</span>
+                <strong>MongoDB</strong>
+                <span>Colección por dominio</span>
+                <ul class="nodo__lista">
+                  <li>empresas · clientes · planes_pago</li>
+                  <li>pagos · productos · pedidos</li>
+                  <li>sesiones · auditoría · outbox</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="diagrama__pie">
+              <span class="diagrama__pie-titulo">Servicios de confianza</span>
+              <div class="diagrama__servicios">
+                <span>RENAPO · CURP</span>
+                <span>Verificamex · Lista Nominal</span>
+                <span>OTP SMS y correo</span>
+                <span>Turnstile</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="principios">
+          <li data-revelar>
+            <strong>El tenant sale del token</strong>
+            <span>La empresa se toma del JWT firmado, nunca del path ni del body. Un negocio no puede leer los datos de otro.</span>
+          </li>
+          <li data-revelar style="--retraso: 80ms">
+            <strong>Sesiones que viven en la base</strong>
+            <span>Cada petición comprueba la sesión contra MongoDB. Si cierras sesión, el token deja de servir al instante.</span>
+          </li>
+          <li data-revelar style="--retraso: 160ms">
+            <strong>Dos identidades, dos puertas</strong>
+            <span>El token de empresa no entra al panel staff y el de staff no entra al API de empresa.</span>
+          </li>
+          <li data-revelar style="--retraso: 240ms">
+            <strong>Errores que no mienten</strong>
+            <span>Si la base no responde al validar una sesión, la API devuelve 503 en lugar de dejar pasar la petición.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SEGURIDAD E IDENTIDAD ============ -->
+    <section class="seccion confianza" id="confianza" aria-labelledby="titulo-confianza">
+      <div class="contenedor">
+        <div class="confianza__grid">
+          <div class="confianza__intro" data-revelar>
+            <p class="antetitulo">Seguridad e identidad</p>
+            <h2 id="titulo-confianza">La confianza se verifica, no se promete.</h2>
+            <p class="encabezado-seccion__bajada">
+              Cada alta pasa por controles reales. Diseñamos PIGNUS para que un
+              dato falso tenga difícil llegar a tu cartera o a tu tienda.
+            </p>
+            <div class="sello-mini" aria-hidden="true">
+              <svg viewBox="0 0 120 120" focusable="false">
+                <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/>
+                <circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 6" opacity=".5"/>
+                <path d="M60 28 38 36v18c0 15 9.5 27.5 22 32 12.5-4.5 22-17 22-32V36l-22-8Zm-3.4 37.2-9.8-9.8 4.2-4.2 5.6 5.6 13-13 4.2 4.2-17.2 17.2Z" fill="currentColor"/>
+              </svg>
+              <span>Protegido por diseño</span>
+            </div>
+          </div>
+
+          <ul class="controles">
+            <li data-revelar>
+              <span class="controles__marca" aria-hidden="true"></span>
+              <div>
+                <strong>KYC con documentos oficiales</strong>
+                <p>Lectura de INE frente y reverso, validación de CURP contra RENAPO y de la INE contra la Lista Nominal de Verificamex.</p>
+              </div>
+            </li>
+            <li data-revelar style="--retraso: 60ms">
+              <span class="controles__marca" aria-hidden="true"></span>
+              <div>
+                <strong>Contacto verificado antes del alta</strong>
+                <p>El cliente confirma teléfono y correo con OTP. La prevalidación se consume una sola vez al crear el registro.</p>
+              </div>
+            </li>
+            <li data-revelar style="--retraso: 120ms">
+              <span class="controles__marca" aria-hidden="true"></span>
+              <div>
+                <strong>Sesiones revocables y cookies protegidas</strong>
+                <p>JWT HS256 con audiencia y caducidad, cookie HttpOnly y revocación en servidor en cada cierre de sesión.</p>
+              </div>
+            </li>
+            <li data-revelar style="--retraso: 180ms">
+              <span class="controles__marca" aria-hidden="true"></span>
+              <div>
+                <strong>Separación de roles y auditoría</strong>
+                <p>Empresas y staff usan identidades distintas. Las acciones internas quedan en una bitácora append-only.</p>
+              </div>
+            </li>
+            <li data-revelar style="--retraso: 240ms">
+              <span class="controles__marca" aria-hidden="true"></span>
+              <div>
+                <strong>Aislamiento multi-tenant</strong>
+                <p>Cada consulta filtra por la empresa del token. La red colaborativa solo comparte conteos agregados, no información sensible de otros negocios.</p>
+              </div>
+            </li>
+            <li data-revelar style="--retraso: 300ms">
+              <span class="controles__marca" aria-hidden="true"></span>
+              <div>
+                <strong>Altas controladas por una persona</strong>
+                <p>Las solicitudes de empresa se revisan y aprueban desde el panel staff. Captcha y correo verificado se activan por configuración.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRECIOS ============ -->
+    <section class="seccion precios" id="precios" aria-labelledby="titulo-precios">
+      <div class="contenedor">
+        <header class="encabezado-seccion encabezado-seccion--centrado" data-revelar>
+          <p class="antetitulo">Precios</p>
+          <h2 id="titulo-precios">Un precio claro para todo PIGNUS V2.</h2>
+          <p class="encabezado-seccion__bajada">
+            Sin planes escondidos: Crédito, Comercio e ID vienen incluidos en la
+            misma suscripción.
+          </p>
+        </header>
+
+        <div class="contrato" data-revelar style="--retraso: 100ms">
+          <div class="contrato__cabecera">
+            <div>
+              <span class="contrato__folio">Contrato de servicio · PIGNUS V2</span>
+              <h3>Todo el producto, una sola mensualidad</h3>
+            </div>
+            <div class="contrato__sello" aria-hidden="true">
+              <img src="assets/marca/pignus-simbolo.svg" alt="" width="44" height="52">
+            </div>
+          </div>
+
+          <div class="contrato__cuerpo">
+            <dl class="contrato__renglones">
+              <div class="renglon">
+                <dt>
+                  <strong>Suscripción mensual</strong>
+                  <span>PIGNUS Crédito, PIGNUS Comercio y PIGNUS ID para tu empresa.</span>
+                </dt>
+                <dd><strong>$450</strong><span>/ mes</span></dd>
+              </div>
+              <div class="renglon">
+                <dt>
+                  <strong>Instalación y puesta en marcha</strong>
+                  <span>Pago único. <em class="etiqueta-promo">Precio promocional</em></span>
+                </dt>
+                <dd><strong>$4,100</strong><span>una vez</span></dd>
+              </div>
+              <div class="renglon">
+                <dt>
+                  <strong>Mantenimiento y soporte</strong>
+                  <span>Por intervención cuando la tienda lo requiera; recomendado cada 3 meses. Actualizaciones, cuidado operativo y acompañamiento.</span>
+                </dt>
+                <dd><strong>$1,450</strong><span>por intervención</span></dd>
+              </div>
+            </dl>
+
+            <div class="contrato__incluye">
+              <span class="contrato__subtitulo">Incluido en tu cuenta</span>
+              <ul class="lista-check">
+                <li>Los tres productos en un mismo tenant</li>
+                <li>Subcuentas para tu equipo</li>
+                <li>Panel staff con auditoría</li>
+                <li>KYC INE / CURP integrado</li>
+                <li>Tienda en línea con catálogo y pedidos</li>
+              </ul>
+              <a class="boton boton--oscuro contrato__boton" href="#contacto">Solicitar una demostración</a>
+              <p class="contrato__nota">La instalación promocional aplica por tiempo limitado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="seccion cta" id="contacto" aria-labelledby="titulo-cta">
+      <div class="cta__fondo" aria-hidden="true"></div>
+      <div class="contenedor cta__interior">
+        <div data-revelar>
+          <p class="antetitulo antetitulo--claro">Siguiente paso</p>
+          <h2 id="titulo-cta">¿Listo para fiar, vender y cobrar con respaldo?</h2>
+          <p class="cta__bajada">
+            Te mostramos PIGNUS V2 con tus procesos y resolvemos tus dudas antes
+            de que decidas.
+          </p>
+        </div>
+        <div class="cta__acciones" data-revelar style="--retraso: 120ms">
+          <!-- EDITAR: sustituye este correo por el canal de contacto real antes de publicar. -->
+          <a class="boton boton--claro boton--grande" href="mailto:contacto@pignus-mx.com?subject=Quiero%20conocer%20PIGNUS%20V2">Escríbenos para una demo</a>
+          <a class="boton boton--fantasma" href="#precios">Volver a precios</a>
+          <p class="cta__nota">Un solo correo y coordinamos la demostración.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <div class="pie__marca">
+        <a class="marca marca--pie" href="#inicio" aria-label="PIGNUS V2, volver arriba">
+          <img class="marca__simbolo" src="assets/marca/pignus-simbolo.svg" alt="" width="30" height="36">
+          <span class="marca__texto">PIGNUS</span>
+          <span class="marca__version">V2</span>
+        </a>
+        <p>Crédito, comercio e identidad para PYMES.</p>
+      </div>
+      <nav class="pie__nav" aria-label="Navegación del pie">
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Capturas</a>
+        <a href="#arquitectura">Arquitectura</a>
+        <a href="#confianza">Seguridad</a>
+        <a href="#precios">Precios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="pie__legal">
+        <p>
+          © 2026 Arnold Yovick Rios Zaldivar. El código de este sitio se
+          distribuye íntegramente bajo <a href="LICENSE">Apache 2.0</a>.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
