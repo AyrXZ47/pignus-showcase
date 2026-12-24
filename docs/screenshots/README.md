@@ -1,17 +1,21 @@
 # Capturas de la vitrina
 
-La galería de `index.html` busca estas imágenes en este orden exacto de nombres:
+Todas las imágenes son capturas reales de PIGNUS V2 con datos de ejemplo (sin
+datos personales reales). Formato: 1600 × 1000 px (relación 16:10).
 
-| Archivo | Sección | Contenido sugerido | Tamaño recomendado |
-|---|---|---|---|
-| `credito.png` | PIGNUS Crédito | Cartera, score y plan de pagos | 1600 × 1000 |
-| `comercio.png` | PIGNUS Comercio | Tienda, catálogo o pedido | 1600 × 1000 |
-| `identidad.png` | PIGNUS ID | Flujo KYC / credencial verificada | 1600 × 1000 |
-| `admin.png` | Panel staff | Solicitudes y auditoría | 1600 × 1000 |
+| Archivo | Sección | Contenido |
+|---|---|---|
+| `landing.png` | Portada | Landing pública actual de PIGNUS V2 |
+| `credito.png` | PIGNUS Crédito | Panel de control con cartera, cobros y alertas |
+| `clientes.png` | Clientes | Ficha de cliente con score y verificaciones |
+| `productos.png` | Productos | Catálogo y productos más vendidos |
+| `comercio.png` | PIGNUS Comercio | Resumen de tienda, ventas y pedidos |
+| `identidad.png` | PIGNUS ID | Compradores con nivel de verificación |
+| `admin.png` | Panel staff | Solicitudes de alta y checklist de evidencia |
+| `movil.png` | Móvil | Portada de PIGNUS en celular (390 × 844 @2x) |
 
-Mientras un PNG no exista, la galería muestra automáticamente una escena
-ilustrativa en HTML/CSS (sin ícono de imagen rota). Al colocar el archivo con
-el nombre indicado, la captura real sustituye a la escena sin tocar código.
+La galería de `index.html` usa las primeras siete imágenes. `movil.png` se usa
+en el README del repositorio.
 
-Formato recomendado: PNG o captura comprimida a PNG, relación 16:10, sin datos
-personales reales (usa datos demo o difumina nombres, CURP, teléfonos y correos).
+Para actualizar una captura, reemplaza el PNG conservando el nombre. Usa datos
+de ejemplo o difumina nombres, CURP, teléfonos y correos reales.
